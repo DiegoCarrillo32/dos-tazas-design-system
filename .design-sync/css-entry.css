@@ -1,0 +1,11 @@
+/* design-sync CSS compile entry.
+ * Re-exports the app's real Tailwind v4 stylesheet (tokens, @theme, @font-face,
+ * base layer) and explicitly registers the component source + authored preview
+ * dir so every utility class they use is emitted into the static bundle CSS.
+ * Tailwind's auto source detection skips the dot-prefixed .design-sync dir, so
+ * the previews @source is required. Compiled by cfg.buildCmd; font url()s are
+ * rewritten from /assets/... (Next public root) to ../public/assets/... after.
+ */
+@import "../src/app/globals.css";
+@source "../src/design-system";
+@source "./previews";
