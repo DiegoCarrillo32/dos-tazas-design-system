@@ -36,15 +36,17 @@ export interface SurfaceProps
   extends React.HTMLAttributes<HTMLDivElement>,
     VariantProps<typeof surfaceVariants> {}
 
-export function Surface({ className, elevation, radius, padding, interactive, ...props }: SurfaceProps) {
-  return (
+export const Surface = React.forwardRef<HTMLDivElement, SurfaceProps>(
+  ({ className, elevation, radius, padding, interactive, ...props }, ref) => (
     <div
+      ref={ref}
       data-slot="surface"
       className={cn(surfaceVariants({ elevation, radius, padding, interactive }), className)}
       {...props}
     />
-  );
-}
+  ),
+);
+Surface.displayName = "Surface";
 
 export function SurfaceHeader({
   title,

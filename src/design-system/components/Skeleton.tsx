@@ -1,8 +1,10 @@
+import * as React from "react";
+
 import { cn } from "../lib/cn";
 
 /** Skeleton — warm-tinted shimmer placeholder. Prefer over spinners for layout. */
-export function Skeleton({ className }: { className?: string }) {
-  return <div className={cn("animate-pulse rounded-md bg-warm-roast/10", className)} />;
+export function Skeleton({ className, ...props }: React.ComponentProps<"div">) {
+  return <div className={cn("animate-pulse rounded-md bg-warm-roast/10", className)} {...props} />;
 }
 
 /** A ready-made card-shaped skeleton, handy for list/grid loading states. */
