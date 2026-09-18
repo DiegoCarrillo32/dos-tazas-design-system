@@ -1,7 +1,9 @@
+"use client";
+
 import * as React from "react";
 import { cva, type VariantProps } from "class-variance-authority";
 
-import { cn } from "@/lib/utils";
+import { cn } from "../lib/cn";
 
 /** IconButton — square, icon-only action. Used for toolbar / row actions. */
 const iconButtonVariants = cva(

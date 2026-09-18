@@ -1,6 +1,6 @@
 import * as React from "react";
 
-import { cn } from "@/lib/utils";
+import { cn } from "../lib/cn";
 
 /**
  * Field — composable label + hint + error wrapper for any control

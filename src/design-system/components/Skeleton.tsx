@@ -1,4 +1,4 @@
-import { cn } from "@/lib/utils";
+import { cn } from "../lib/cn";
 
 /** Skeleton — warm-tinted shimmer placeholder. Prefer over spinners for layout. */
 export function Skeleton({ className }: { className?: string }) {

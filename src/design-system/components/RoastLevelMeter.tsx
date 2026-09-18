@@ -3,7 +3,7 @@
 import * as React from "react";
 import { Coffee } from "lucide-react";
 
-import { cn } from "@/lib/utils";
+import { cn } from "../lib/cn";
 
 export const ROAST_LEVELS = ["Light", "Medium", "Medium-Dark", "Dark"] as const;
 export type RoastLevel = (typeof ROAST_LEVELS)[number];

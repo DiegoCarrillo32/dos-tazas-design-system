@@ -1,8 +1,10 @@
+"use client";
+
 import * as React from "react";
 import { Loader2 } from "lucide-react";
 import { cva, type VariantProps } from "class-variance-authority";
 
-import { cn } from "@/lib/utils";
+import { cn } from "../lib/cn";
 
 /**
  * Button — the workhorse action. The signature Dos Tazas CTA is the warm-roast

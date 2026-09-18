@@ -1,7 +1,7 @@
 import * as React from "react";
 import { Check } from "lucide-react";
 
-import { cn } from "@/lib/utils";
+import { cn } from "../lib/cn";
 
 export interface Step {
   label: React.ReactNode;

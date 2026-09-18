@@ -1,6 +1,6 @@
 import * as React from "react";
 
-import { cn } from "@/lib/utils";
+import { cn } from "../lib/cn";
 
 /** Presentational scaffolding for the showcase (not part of the DS itself). */
 

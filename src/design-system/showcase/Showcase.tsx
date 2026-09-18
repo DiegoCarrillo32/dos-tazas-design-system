@@ -4,7 +4,7 @@ import * as React from "react";
 import { Sun, Moon, Coffee } from "lucide-react";
 
 import { useTheme } from "@/providers/ThemeProvider";
-import { cn } from "@/lib/utils";
+import { cn } from "../lib/cn";
 import { Foundations } from "./Foundations";
 import { BasicShowcase } from "./BasicShowcase";
 import { AdvancedShowcase } from "./AdvancedShowcase";

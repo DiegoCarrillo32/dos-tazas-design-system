@@ -16,7 +16,7 @@ import {
   Check,
 } from "lucide-react";
 
-import { cn } from "@/lib/utils";
+import { cn } from "../lib/cn";
 import { brandColors, semanticColors, typeScale, radiusScale, elevation, opacitySteps } from "../tokens";
 import { Section, Block } from "./ui";
 

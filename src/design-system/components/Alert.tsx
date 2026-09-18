@@ -2,7 +2,7 @@ import * as React from "react";
 import { Info, CircleCheck, TriangleAlert, OctagonX } from "lucide-react";
 import { cva, type VariantProps } from "class-variance-authority";
 
-import { cn } from "@/lib/utils";
+import { cn } from "../lib/cn";
 
 const alertVariants = cva("flex gap-3 rounded-xl border p-4 text-sm", {
   variants: {
